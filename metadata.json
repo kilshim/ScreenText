@@ -1,0 +1,5 @@
+{
+  "name": "ScreenText",
+  "description": "A stealth teleprompter web application designed for OBS streamers. Features a distraction-free reading interface, chroma-key support for transparent overlays, and keyboard-controlled scrolling mechanics.",
+  "requestFramePermissions": []
+}
